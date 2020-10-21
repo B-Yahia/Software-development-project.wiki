@@ -18,18 +18,24 @@ https://b2qpk.draftium.site
 
 ## User stories
 
-Users should be able to access the website.
-Users should be able to see all the products.
-Users should be able to open the product page.
-Users should be able to add products to the cart.
-Users should be able to remove the products from the cart.
-Users should be able to view the cart.
-Users should be able to view the contact page.
-Users should be able to view the about us page.
-Users should be able to comment on the product.
-Users should be able to checkout.
-Users should be able to enter the credit card number.
-Users should be able to enter the address of delivery.
+* Users should be able to access the website.
+* Users should be able to see all the products.
+* Users should be able to open the product page.
+* Users should be able to add products to the cart.
+* Users should be able to remove the products from the cart.
+* Users should be able to view the cart.
+* Users should be able to view the contact page.
+* Users should be able to view the about us page.
+* Users should be able to comment on the product.
+* Users should be able to checkout.
+* Users should be able to enter the credit card number.
+* Users should be able to enter the address of delivery.
+
+## List of tasks to be done by the 24 October:
+
+* Finish the home page coding.
+* Share it in GitHub.
+
 
 
 
